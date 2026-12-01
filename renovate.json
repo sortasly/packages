@@ -3,13 +3,13 @@
 	"extends": ["config:best-practices"],
 	"timezone": "Australia/Sydney",
 	"baseBranchPatterns": ["$default"],
-	"reviewers": ["lilsnibbi"],
+	"reviewers": ["sortasly"],
 	"labels": ["dependencies", "renovate"],
 	"dependencyDashboardLabels": ["dependencies", "renovate"],
 	"prCreation": "immediate",
 	"automerge": false,
 	"vulnerabilityAlerts": {
-		"assignees": ["lilsnibbi"],
+		"assignees": ["sortasly"],
 		"labels": ["dependencies", "renovate", "security"]
 	},
 	"packageRules": [

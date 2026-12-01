@@ -6,6 +6,8 @@ update dependent packages when a dependency requires a new release.
 Tags are helpers-vX.Y.Z, logger-vX.Y.Z and discord-vX.Y.Z.
 
 The Release workflow checks Windows and Linux before running Release Please.
+CI and release jobs share the Bun version from the root manifest. Release Please
+owns the generated changelogs; the formatter leaves them unchanged.
 Release PRs receive a regenerated Bun lockfile. Merge only after both Verify checks pass.
 Publishing checks out each released tag and publishes helpers, logger, then discord.
 Each archive includes source, its manifest and README, and the shared MIT license.

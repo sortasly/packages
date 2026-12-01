@@ -23,7 +23,7 @@
 	"engineStrict": true,
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/lilsnibbi/packages.git",
+		"url": "git+https://github.com/sortasly/packages.git",
 		"directory": "helpers"
 	},
 	"publishConfig": {
