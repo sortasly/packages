@@ -81,10 +81,10 @@ describe("DiscordClient", () => {
 	});
 
 	test("login rejects before any network call when an env var is missing", async () => {
-		const guarded = makeClient(["DEFINITELY_NOT_SET_lilsnibbi_utils"]);
+		const guarded = makeClient(["DEFINITELY_NOT_SET_sortasly_utils"]);
 
 		await expect(guarded.login()).rejects.toThrow(
-			"Missing env vars: DEFINITELY_NOT_SET_lilsnibbi_utils",
+			"Missing env vars: DEFINITELY_NOT_SET_sortasly_utils",
 		);
 		expect(guarded.components.events.size).toBe(0);
 	});

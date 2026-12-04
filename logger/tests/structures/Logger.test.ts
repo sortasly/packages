@@ -50,7 +50,7 @@ function capture(stream: NodeJS.WriteStream, sink: string[]): StreamSpy {
 }
 
 beforeEach(() => {
-	directory = mkdtempSync(join(tmpdir(), "lilsnibbi-logger-"));
+	directory = mkdtempSync(join(tmpdir(), "sortasly-logger-"));
 	loggers = [];
 	logger = new Logger({ name: "tester", timeformat: "en-AU", colors: false });
 	stdout = [];

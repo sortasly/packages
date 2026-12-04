@@ -29,7 +29,7 @@ function today(): string {
 }
 
 beforeEach(() => {
-	directory = mkdtempSync(join(tmpdir(), "lilsnibbi-logfile-"));
+	directory = mkdtempSync(join(tmpdir(), "sortasly-logfile-"));
 	files = [];
 });
 

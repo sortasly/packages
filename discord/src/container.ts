@@ -9,7 +9,7 @@ import type { DiscordClient } from "./DiscordClient";
  *
  * @example
  * ```ts
- * declare module "@lilsnibbi/discord" {
+ * declare module "@sortasly/discord" {
  *   interface Container {
  *     db: Database;
  *   }
@@ -30,7 +30,7 @@ export interface Container {
  *
  * @example
  * ```ts
- * import { container } from "@lilsnibbi/discord";
+ * import { container } from "@sortasly/discord";
  *
  * container.client.log.notif("ready");
  * ```

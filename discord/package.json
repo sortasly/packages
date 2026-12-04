@@ -1,6 +1,6 @@
 {
-	"name": "@lilsnibbi/discord",
-	"version": "1.1.0",
+	"name": "@sortasly/discord",
+	"version": "1.0.0",
 	"description": "Client, command, event and pagination structures for discord.js bots on the Bun runtime.",
 	"license": "MIT",
 	"private": false,
@@ -27,7 +27,7 @@
 		"directory": "discord"
 	},
 	"dependencies": {
-		"@lilsnibbi/logger": "workspace:^"
+		"@sortasly/logger": "workspace:^"
 	},
 	"peerDependencies": {
 		"discord.js": "^14.27.0"

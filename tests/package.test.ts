@@ -7,7 +7,7 @@ import discord from "../discord/package.json";
 
 test("all published archives install together and expose their public APIs", async () => {
 	const root = resolve(import.meta.dir, "..");
-	const temporary = mkdtempSync(join(tmpdir(), "lilsnibbi-packages-"));
+	const temporary = mkdtempSync(join(tmpdir(), "sortasly-packages-"));
 	const dependencies: Record<string, string> = {
 		"discord.js": discord.devDependencies["discord.js"],
 	};
@@ -71,7 +71,7 @@ test("all published archives install together and expose their public APIs", asy
 				manifest.dependencies ?? {},
 			)) {
 				const sibling = await Bun.file(
-					join(root, dependency.replace("@lilsnibbi/", ""), "package.json"),
+					join(root, dependency.replace("@sortasly/", ""), "package.json"),
 				).json();
 				expect(range).toBe(`^${sibling.version}`);
 			}
@@ -85,7 +85,7 @@ test("all published archives install together and expose their public APIs", asy
 				dependencies,
 				overrides: Object.fromEntries(
 					Object.entries(dependencies).filter(([name]) =>
-						name.startsWith("@lilsnibbi/"),
+						name.startsWith("@sortasly/"),
 					),
 				),
 			}),
@@ -97,10 +97,10 @@ test("all published archives install together and expose their public APIs", asy
 		expect(install.exitCode, install.stderr.toString()).toBe(0);
 		const smoke = `const expected = ${JSON.stringify(expected)};
 			for (const [name, symbols] of Object.entries(expected)) {
-				const api = await import('@lilsnibbi/' + name);
+				const api = await import('@sortasly/' + name);
 				for (const symbol of symbols) if (typeof api[symbol] !== 'function') throw new Error(name + ': ' + symbol);
 			}
-			const { Logger } = await import('@lilsnibbi/logger');
+			const { Logger } = await import('@sortasly/logger');
 			const logger = new Logger({ name: 'archive-test', colors: false, layout: 'box' });
 			if (typeof logger.notif('Ready', true) !== 'string') throw new Error('Logger archive failed');
 			logger.close();`;

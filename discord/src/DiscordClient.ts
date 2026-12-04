@@ -5,7 +5,7 @@ import {
 	Routes,
 	type APIApplicationCommand,
 } from "discord.js";
-import { Logger, type LoggerOptions } from "@lilsnibbi/logger";
+import { Logger, type LoggerOptions } from "@sortasly/logger";
 import { DiscordCommand } from "./DiscordCommand";
 import { type AnyDiscordEvent, DiscordEvent } from "./DiscordEvent";
 import {

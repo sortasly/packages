@@ -1,5 +1,5 @@
 {
-	"name": "lilsnibbi-packages",
+	"name": "sortasly-packages",
 	"private": true,
 	"type": "module",
 	"packageManager": "bun@1.4.5",

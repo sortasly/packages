@@ -29,7 +29,7 @@ export type CommandInteraction =
  *
  * @example
  * ```ts
- * declare module "@lilsnibbi/discord" {
+ * declare module "@sortasly/discord" {
  *   interface DiscordCommandMetadata {
  *     cooldown?: number;
  *     category?: string;

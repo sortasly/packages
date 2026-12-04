@@ -1,4 +1,4 @@
-# @lilsnibbi packages
+# @sortasly packages
 
 Bun packages: `helpers`, `logger`, `discord`.
 

@@ -1,5 +1,5 @@
 /**
- * Entry point for `@lilsnibbi/logger`.
+ * Entry point for `@sortasly/logger`.
  *
  * The class is the whole of the public surface for most uses; the theme
  * engine, the stack renderer and every option type are exported alongside it

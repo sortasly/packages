@@ -1,6 +1,6 @@
 {
-	"name": "@lilsnibbi/logger",
-	"version": "1.2.0",
+	"name": "@sortasly/logger",
+	"version": "1.0.0",
 	"description": "Structured console logger for the Bun runtime, with no styling dependency.",
 	"license": "MIT",
 	"private": false,
@@ -30,7 +30,7 @@
 		"access": "public"
 	},
 	"dependencies": {
-		"@lilsnibbi/helpers": "workspace:^"
+		"@sortasly/helpers": "workspace:^"
 	},
 	"scripts": {
 		"postpack": "bun ../scripts/license.ts --clean",
