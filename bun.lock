@@ -11,7 +11,7 @@
     },
     "discord": {
       "name": "@sortasly/discord",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@sortasly/logger": "workspace:^",
       },
@@ -24,11 +24,11 @@
     },
     "helpers": {
       "name": "@sortasly/helpers",
-      "version": "1.0.0",
+      "version": "1.1.0",
     },
     "logger": {
       "name": "@sortasly/logger",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@sortasly/helpers": "workspace:^",
       },
