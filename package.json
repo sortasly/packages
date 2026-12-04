@@ -11,8 +11,8 @@
 	"scripts": {
 		"typecheck": "bun tsc --noEmit",
 		"test": "bun test",
-		"lint": "bun fmt --check",
-		"pretty": "bun fmt",
+		"lint": "bun fmt --check --ignore-pattern \"**/CHANGELOG.md\"",
+		"pretty": "bun fmt --ignore-pattern \"**/CHANGELOG.md\"",
 		"audit": "bun audit --audit-level=high",
 		"release:verify": "bun scripts/verifyRelease.ts",
 		"check": "bun run typecheck && bun run test && bun run release:verify && bun run lint"
