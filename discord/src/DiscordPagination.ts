@@ -40,8 +40,7 @@ export type MessageActionRow = ActionRowBuilder<
 
 /** Interactions a pagination can attach itself to. */
 export type PaginationInteraction =
-	| ButtonInteraction
-	| ChatInputCommandInteraction;
+	ButtonInteraction | ChatInputCommandInteraction;
 
 /** Anything a pagination can be sent in reply to. */
 export type PaginationTarget = PaginationInteraction | Message;
@@ -154,8 +153,7 @@ export interface PaginationEmbedOptions extends PaginationBaseOptions {
 
 /** Every pagination mode, discriminated by `type`. */
 export type PaginationOptions =
-	| PaginationContainerOptions
-	| PaginationEmbedOptions;
+	PaginationContainerOptions | PaginationEmbedOptions;
 
 /** Resolved mode, holding only the fields that mode actually uses. */
 type PaginationMode =

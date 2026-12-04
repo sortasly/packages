@@ -11,14 +11,13 @@
 	"scripts": {
 		"typecheck": "bun tsc --noEmit",
 		"test": "bun test",
-		"lint": "bun biome check .",
-		"pretty": "bun biome format --write .",
+		"lint": "bun fmt --check",
+		"pretty": "bun fmt",
 		"audit": "bun audit --audit-level=high",
 		"release:verify": "bun scripts/verifyRelease.ts",
 		"check": "bun run typecheck && bun run test && bun run release:verify && bun run lint"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
 		"@types/bun": "1.4.5",
 		"typescript": "7.0.2"
 	}

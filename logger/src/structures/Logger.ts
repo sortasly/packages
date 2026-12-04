@@ -208,8 +208,9 @@ export interface LoggerOptions {
  * life of the logger, the other is a process-wide V8 setting read when an
  * error is thrown rather than when it is logged.
  */
-export interface LogCallOptions
-	extends Partial<Omit<LoggerOptions, "file" | "stackTraceLimit">> {
+export interface LogCallOptions extends Partial<
+	Omit<LoggerOptions, "file" | "stackTraceLimit">
+> {
 	/**
 	 * Return the formatted string instead of emitting it. Nothing is written
 	 * to the console or the log file, and `transport` is not called.

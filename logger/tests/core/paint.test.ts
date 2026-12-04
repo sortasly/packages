@@ -1,4 +1,3 @@
-// biome-ignore-all lint/complexity/useLiteralKeys: TypeScript requires bracket access for environment index signatures.
 import { afterEach, describe, expect, test } from "bun:test";
 import { colorSupported, paint, stripAnsi } from "../../src/core/paint";
 

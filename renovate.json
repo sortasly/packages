@@ -18,7 +18,7 @@
 		{
 			"description": "Group Bun and TypeScript development tooling",
 			"matchDepTypes": ["devDependencies"],
-			"matchPackageNames": ["@biomejs/biome", "@types/bun", "typescript"],
+			"matchPackageNames": ["@types/bun", "typescript"],
 			"groupName": "Bun development tooling",
 			"addLabels": ["bun"]
 		},

@@ -18,8 +18,7 @@ export type CommandData =
 
 /** Interactions a command's `execute` handler can receive. */
 export type CommandInteraction =
-	| ChatInputCommandInteraction
-	| ContextMenuCommandInteraction;
+	ChatInputCommandInteraction | ContextMenuCommandInteraction;
 
 /**
  * Arbitrary per-command data, empty by default.

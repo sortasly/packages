@@ -319,11 +319,8 @@ export class DiscordClient extends Client {
 	}
 
 	/** Register a piece, retaining contextual event-source and subclass inference. */
-	// biome-ignore lint/suspicious/noExplicitAny: event-name widening preserves source inference
 	public registerPiece(piece: DiscordEvent<"client", any, this>): void;
-	// biome-ignore lint/suspicious/noExplicitAny: event-name widening preserves source inference
 	public registerPiece(piece: DiscordEvent<"rest", any, this>): void;
-	// biome-ignore lint/suspicious/noExplicitAny: event-name widening preserves source inference
 	public registerPiece(piece: DiscordEvent<"custom", any, this>): void;
 	public registerPiece(piece: DiscordCommand<this>): void;
 	public registerPiece(

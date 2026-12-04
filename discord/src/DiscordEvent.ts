@@ -15,7 +15,6 @@ import type { Client, ClientEvents, RestEvents } from "discord.js";
  * }
  * ```
  */
-// biome-ignore lint/suspicious/noEmptyInterface: the empty shape is the extension point
 export interface DiscordEventCustomType {}
 
 /** Which discord.js emitter an event belongs to. */
@@ -118,9 +117,6 @@ export class DiscordEvent<
  * @typeParam C - The bot's `Client` type, forwarded to every handler.
  */
 export type AnyDiscordEvent<C extends Client = Client> =
-	// biome-ignore lint/suspicious/noExplicitAny: widening K is the point
 	| DiscordEvent<"client", any, C>
-	// biome-ignore lint/suspicious/noExplicitAny: widening K is the point
 	| DiscordEvent<"rest", any, C>
-	// biome-ignore lint/suspicious/noExplicitAny: widening K is the point
 	| DiscordEvent<"custom", any, C>;
